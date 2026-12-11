@@ -1,6 +1,6 @@
 {
   "dealership": "Capilano Volkswagen",
-  "generated_at": "2026-12-10T06:31:23",
+  "generated_at": "2026-12-10T21:24:53",
   "vehicle_count": 120,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -50,6 +50,18 @@
     {
       "name": "New Volkswagen Inventoryat Capilano Volkswagen in North Vancouver",
       "vin": "1V2FC2CA2TC221635",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/d931563cdd2d.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Capilano Volkswagen in North Vancouver",
+      "vin": "1V2FC2CA2TC221635",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/623898daf2b7.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Capilano Volkswagen in North Vancouver",
+      "vin": "1V2FC2CA2TC221635",
       "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/053798c64c42.html",
       "condition": "new"
     },
@@ -61,8 +73,38 @@
     },
     {
       "name": "New Volkswagen Inventoryat Capilano Volkswagen in North Vancouver",
+      "vin": "1V2FC2CA2TC221635",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/8aff8351a053.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Capilano Volkswagen in North Vancouver",
+      "vin": "1V2FC2CA2TC221635",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/392d910de2d6.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Capilano Volkswagen in North Vancouver",
+      "vin": "1V2FC2CA2TC221635",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/b1ed764e3462.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Capilano Volkswagen in North Vancouver",
+      "vin": "1V2FC2CA2TC221635",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/b604bcc3371a.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Capilano Volkswagen in North Vancouver",
       "vin": "1V2FC2CA3TC219358",
       "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/01a84ba4e54b.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Capilano Volkswagen in North Vancouver",
+      "vin": "1V2FC2CA2TC221635",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/e24feacb8e41.html",
       "condition": "new"
     },
     {
@@ -501,24 +543,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Volkswagen Taos Highline 4MOTION",
-      "vin": "3VV4C7B23TM004806",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/d931563cdd2d.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Volkswagen Taos Comfortline Black Edition 4MOTION",
-      "vin": "3VV2C7B23TM059053",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/623898daf2b7.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "new"
-    },
-    {
       "name": "2026 Volkswagen Taos Trendline 4MOTION",
       "vin": "3VV8C7B25TM065494",
       "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/44d62f1006f8.html",
@@ -564,24 +588,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Volkswagen Taos Comfortline 4MOTION",
-      "vin": "3VVVC7B21TM081372",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/8aff8351a053.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Comfortline 4MOTION",
-      "vin": "3VVER7RM9TM085921",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/392d910de2d6.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new"
-    },
-    {
       "name": "2026 Volkswagen Tiguan Comfortline 4MOTION",
       "vin": "3VVER7RM2TM109878",
       "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/de6860d3c39c.html",
@@ -594,24 +600,6 @@
       "name": "2026 Volkswagen Tiguan Comfortline R-Line Black Edition 4MOTION",
       "vin": "3VVGR7RM7TM114289",
       "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/77aaf784d543.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Trendline 4MOTION",
-      "vin": "3VVBR7RM7TM114285",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/b1ed764e3462.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Comfortline 4MOTION",
-      "vin": "3VVER7RMXTM122913",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/b604bcc3371a.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Tiguan",
@@ -684,15 +672,6 @@
       "name": "2026 Volkswagen Tiguan Comfortline 4MOTION",
       "vin": "3VVER7RM3TM167823",
       "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/6281efe984cb.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Comfortline 4MOTION",
-      "vin": "3VVER7RMXTM170492",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/new/e24feacb8e41.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Tiguan",
