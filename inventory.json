@@ -1,7 +1,7 @@
 {
   "dealership": "Capilano Volkswagen",
-  "generated_at": "2026-12-10T21:24:53",
-  "vehicle_count": 120,
+  "generated_at": "2026-12-11T02:07:30",
+  "vehicle_count": 121,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -138,27 +138,27 @@
       "condition": "new"
     },
     {
-      "name": "2015 Volkswagen Jetta Sedan Trendline+",
+      "name": "2015 Volkswagen Jetta Trendline+ | Automatic",
       "vin": "3VW2K7AJ8FM296780",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/6266a88fc980.html",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/db655c729af5.html",
       "year": 2015,
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "used"
     },
     {
-      "name": "2016 Volkswagen Jetta Sedan Highline",
+      "name": "2016 Volkswagen Jetta Highline | Automatic",
       "vin": "3VWL07AJ3GM321385",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/cedfea51ef1e.html",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/82c36f506c6a.html",
       "year": 2016,
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "used"
     },
     {
-      "name": "2016 Volkswagen Jetta Sedan Trendline+ | Appearance & Connectivity Package",
+      "name": "2016 Volkswagen Jetta Trendline+ | Automatic",
       "vin": "3VW267AJ3GM337435",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/4f39fd68912d.html",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/6ad13f19de49.html",
       "year": 2016,
       "make": "Volkswagen",
       "model": "Jetta",
@@ -183,9 +183,9 @@
       "condition": "used"
     },
     {
-      "name": "2017 Volkswagen Jetta Sedan Wolfsburg Edition | Automatic",
+      "name": "2017 Volkswagen Jetta Wolfsburg Edition | Automatic",
       "vin": "3VWDB7AJXHM409348",
-      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/9b4ffdc8320c.html",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/72e929302eb7.html",
       "year": 2017,
       "make": "Volkswagen",
       "model": "Jetta",
@@ -216,6 +216,15 @@
       "year": 2019,
       "make": "Volkswagen",
       "model": "Golf",
+      "condition": "used"
+    },
+    {
+      "name": "2021 Volkswagen Atlas Execline | R-Line Package",
+      "vin": "1V2FR2CA2MC568429",
+      "url": "https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/af9d00c4d610.html",
+      "year": 2021,
+      "make": "Volkswagen",
+      "model": "Atlas",
       "condition": "used"
     },
     {

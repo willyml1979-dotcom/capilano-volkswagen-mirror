@@ -1,6 +1,6 @@
 # Capilano Volkswagen
 
-Volkswagen dealership in North Vancouver. AI-readable inventory mirror, about 120 vehicles.
+Volkswagen dealership in North Vancouver. AI-readable inventory mirror, about 121 vehicles.
 
 - Official website: https://www.capilanovw.com
 - Used vehicles: https://willyml1979-dotcom.github.io/capilano-volkswagen-mirror/used/
